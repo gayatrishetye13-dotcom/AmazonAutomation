@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T12:46:24 IST" name="Suite" finished-at="2026-12-20T12:46:33 IST" duration-ms="9783">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T12:46:24 IST" name="Test" finished-at="2026-12-20T12:46:33 IST" duration-ms="9783">
+      <class name="TAsK1.ShoppingAutomation.OrderSubmissionTest">
+        <test-method signature="submitOrder()[pri:0, instance:TAsK1.ShoppingAutomation.OrderSubmissionTest@22ff4249]" started-at="2026-12-20T12:46:33 IST" name="submitOrder" finished-at="2026-12-20T12:46:33 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+      </class> <!-- TAsK1.ShoppingAutomation.OrderSubmissionTest -->
+      <class name="TAsK1.ShoppingAutomation.BookingConfirmationTest">
+        <test-method signature="verifyBookingConfirmation()[pri:0, instance:TAsK1.ShoppingAutomation.BookingConfirmationTest@2d1ef81a]" started-at="2026-12-20T12:46:33 IST" name="verifyBookingConfirmation" finished-at="2026-12-20T12:46:33 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookingConfirmation -->
+      </class> <!-- TAsK1.ShoppingAutomation.BookingConfirmationTest -->
+      <class name="TAsK1.ShoppingAutomation.ProductDetailsTest">
+        <test-method signature="verifyProductDetails()[pri:0, instance:TAsK1.ShoppingAutomation.ProductDetailsTest@702657cc]" started-at="2026-12-20T12:46:24 IST" name="verifyProductDetails" finished-at="2026-12-20T12:46:27 IST" duration-ms="2081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetails -->
+      </class> <!-- TAsK1.ShoppingAutomation.ProductDetailsTest -->
+      <class name="TAsK1.ShoppingAutomation.CartValidationTest">
+        <test-method signature="verifyCart()[pri:0, instance:TAsK1.ShoppingAutomation.CartValidationTest@40a4337a]" started-at="2026-12-20T12:46:28 IST" name="verifyCart" finished-at="2026-12-20T12:46:31 IST" duration-ms="3143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCart -->
+      </class> <!-- TAsK1.ShoppingAutomation.CartValidationTest -->
+      <class name="TAsK1.ShoppingAutomation.ProductAvailabilityTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TAsK1.ShoppingAutomation.ProductAvailabilityTest@45752059]" started-at="2026-12-20T12:46:18 IST" name="setUp" finished-at="2026-12-20T12:46:24 IST" duration-ms="5943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyProductAvailability()[pri:0, instance:TAsK1.ShoppingAutomation.ProductAvailabilityTest@45752059]" started-at="2026-12-20T12:46:24 IST" name="verifyProductAvailability" finished-at="2026-12-20T12:46:24 IST" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductAvailability -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TAsK1.ShoppingAutomation.ProductAvailabilityTest@45752059]" started-at="2026-12-20T12:46:34 IST" name="tearDown" finished-at="2026-12-20T12:46:34 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TAsK1.ShoppingAutomation.ProductAvailabilityTest -->
+      <class name="TAsK1.ShoppingAutomation.CustomerDetailsTest">
+        <test-method signature="verifyCustomerDetails()[pri:0, instance:TAsK1.ShoppingAutomation.CustomerDetailsTest@6025e1b6]" started-at="2026-12-20T12:46:31 IST" name="verifyCustomerDetails" finished-at="2026-12-20T12:46:33 IST" duration-ms="1807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCustomerDetails -->
+      </class> <!-- TAsK1.ShoppingAutomation.CustomerDetailsTest -->
+      <class name="TAsK1.ShoppingAutomation.AddToCartTest">
+        <test-method signature="addProductToCart()[pri:0, instance:TAsK1.ShoppingAutomation.AddToCartTest@6a6cb05c]" started-at="2026-12-20T12:46:27 IST" name="addProductToCart" finished-at="2026-12-20T12:46:28 IST" duration-ms="1310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCart -->
+      </class> <!-- TAsK1.ShoppingAutomation.AddToCartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

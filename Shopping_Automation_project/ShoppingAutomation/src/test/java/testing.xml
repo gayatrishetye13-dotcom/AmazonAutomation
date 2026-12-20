@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+
+            <class name="TAsK1.ShoppingAutomation.ProductAvailabilityTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.ProductDetailsTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.AddToCartTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.CartValidationTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.CustomerDetailsTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.OrderSubmissionTest"/>
+
+            <class name="TAsK1.ShoppingAutomation.BookingConfirmationTest"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
